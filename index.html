@@ -8,11 +8,14 @@
 <meta charset="utf-8">
 <title>ليان المهاوش | دفتر</title>
 
+<meta name="theme-color" content="#070c18">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>html,body{background-color:#070c18;margin:0}</style>
 </head>
 <body>
 <x-dc>
 <helmet>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Amatic+SC:wght@700&family=Jost:wght@400;500;700&family=Lalezar&family=Aref+Ruqaa:wght@700&family=Archivo+Black&family=Instrument+Serif:ital@0;1&family=Noto+Sans+Devanagari:wght@400;600;800&display=swap" rel="stylesheet">
+
 <style>
 body{margin:0;background:#0f1a33}
 .root[data-theme=light]{--paper:#fbf8f1;--grid:rgba(23,71,176,.045);--ink:#0e1b33;--muted:#45526e;--accent:#1747b0;--ring:#1d4fc4;--line:rgba(14,27,51,.85);--soft:#e8eefb;--card:#ffffff;--chip:rgba(255,255,255,.72)}
@@ -560,6 +563,10 @@ body,.root[data-theme=light]{background-color:#1e1e1e;background-image:url("data
 .menu{background:#111a2f;border-color:rgba(243,234,217,.2)}.menu .mi{color:#f3ead9}.menu .mlabel{color:#b9ae9b}.menu .mi:hover{background:rgba(243,234,217,.1)}
 .root[data-theme=light] .menu{background:#fffaf0;border-color:rgba(30,30,30,.15)}.root[data-theme=light] .menu .mi{color:#1e1e1e}.root[data-theme=light] .menu .mlabel{color:#5a4630}.root[data-theme=light] .menu .mi:hover{background:rgba(30,30,30,.07)}
 .menu .mi[aria-pressed=true]{background:#ffd84a;color:#1e1e1e}.menu .ai{background:#2a52be;color:#fff}
+/* English nav fits the phone width */
+@media(max-width:480px){.root[lang=en] .links{gap:0}.root[lang=en] .nl{padding:0 4px}.root[lang=en] .nl .nlw{height:17px}.root[lang=en] .nl[href="#contact"] .nlw{height:15px}}
+@media(max-width:860px){.root[lang=en] .ab-lead .lead,.root[lang=es] .ab-lead .lead,.root[lang=fr] .ab-lead .lead{font-size:33px;line-height:1.25}}
+@media(max-width:480px){.root[lang=en] .nl{padding:0 3px}.root[lang=en] .nl .nlw{height:15px}.root[lang=en] .nl[href="#contact"] .nlw{height:13px}}
 
 @keyframes wslide{to{transform:translateX(calc(-1px * var(--dx)))}}
 
