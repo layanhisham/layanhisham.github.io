@@ -568,6 +568,50 @@ body,.root[data-theme=light]{background-color:#1e1e1e;background-image:url("data
 @media(max-width:860px){.root[lang=en] .ab-lead .lead,.root[lang=es] .ab-lead .lead,.root[lang=fr] .ab-lead .lead{font-size:33px;line-height:1.25}}
 @media(max-width:480px){.root[lang=en] .nl{padding:0 3px}.root[lang=en] .nl .nlw{height:15px}.root[lang=en] .nl[href="#contact"] .nlw{height:13px}}
 
+/* fluid type: every size shrinks smoothly with the screen */
+.hero .tag{font-size:clamp(28px,22.52px + 1.522vw,42px)!important}
+.root[lang=en] .hero .tag,.root[lang=es] .hero .tag,.root[lang=fr] .hero .tag{font-size:clamp(30px,22.96px + 1.957vw,48px)!important}
+.ab-lead .lead{font-size:clamp(23px,16.35px + 1.848vw,40px)!important}
+.root[lang=en] .ab-lead .lead,.root[lang=es] .ab-lead .lead,.root[lang=fr] .ab-lead .lead{font-size:clamp(29px,20.00px + 2.500vw,52px)!important}
+.sec-h .hint,.netwrap .hint{font-size:clamp(16px,15.22px + 0.217vw,18px)!important}
+.edu1 h3{font-size:clamp(26px,18.96px + 1.957vw,44px)!important}
+.root[lang=en] .edu1 h3,.root[lang=es] .edu1 h3,.root[lang=fr] .edu1 h3{font-size:clamp(32px,24.17px + 2.174vw,52px)!important}
+.edu1 .num{font-size:clamp(42px,33.39px + 2.391vw,64px)!important}
+.edu1 .xrole{font-size:clamp(17px,15.04px + 0.543vw,22px)!important}
+.edu1 .xsum{font-size:clamp(16px,14.83px + 0.326vw,19px)!important}
+.crow b{font-size:clamp(15.5px,14.13px + 0.380vw,19px)!important}
+.neth{font-size:clamp(28px,21.74px + 1.739vw,44px)!important}
+.root[lang=en] .neth,.root[lang=es] .neth,.root[lang=fr] .neth{font-size:clamp(34px,26.96px + 1.957vw,52px)!important}
+.proj h3{font-size:clamp(28px,23.30px + 1.304vw,40px)!important}
+.root[lang=en] .proj h3,.root[lang=es] .proj h3,.root[lang=fr] .proj h3{font-size:clamp(36px,29.74px + 1.739vw,52px)!important}
+.proj .ptxt>p{font-size:clamp(16px,15.22px + 0.217vw,18px)!important}
+.proj .num{font-size:clamp(46px,31.13px + 4.130vw,84px)!important}
+.xcard h3{font-size:clamp(25px,20.70px + 1.196vw,36px)!important}
+.root[lang=en] .xcard h3,.root[lang=es] .xcard h3,.root[lang=fr] .xcard h3{font-size:clamp(34px,26.17px + 2.174vw,54px)!important}
+.xcard .xrole{font-size:clamp(16px,14.83px + 0.326vw,19px)!important}
+.xcard .xsum{font-size:clamp(16px,14.83px + 0.326vw,19px)!important}
+.xcard .xmore{font-size:clamp(14px,13.61px + 0.109vw,15px)!important}
+.gh{font-size:clamp(15.5px,14.52px + 0.272vw,18px)!important}
+.ghmore b{font-size:clamp(16px,13.65px + 0.652vw,22px)!important}
+.end .line{font-size:clamp(20px,16.09px + 1.087vw,30px)!important}
+.sec-h h2 img.ink,.sec-h h2 img{height:clamp(46px,13.91px + 8.913vw,128px)!important;width:auto;max-width:100%;object-fit:contain}
+.names img{height:clamp(38px,20.00px + 5.000vw,84px)!important;width:auto;max-width:100%;object-fit:contain}
+
+/* nothing cut off at in-between widths */
+.end h2 img{height:clamp(44px,17.1px + 7.47vw,112px)!important;width:auto!important;max-width:100%;object-fit:contain;object-position:left center}
+.root[lang=ar] .end h2 img{object-position:right center}
+.sec-h h2:has(sup){max-width:100%}.sec-h h2:has(sup) img{max-width:calc(100% - 46px)!important}
+.names{flex-wrap:wrap;gap:12px 28px}.names img{height:clamp(34px,8.3px + 5.9vw,84px)!important;max-width:100%}
+@media(min-width:981px) and (max-width:1240px){.brand span{display:none}.nl{padding:0 9px!important}.nl .nlw{height:23px!important}.nl[href="#contact"] .nlw{height:20px!important}}
+/* softer ruled lines so small text stays readable */
+.ppr{background-image:linear-gradient(90deg,transparent 58px,rgba(226,54,43,.75) 58px 60px,transparent 60px),repeating-linear-gradient(180deg,transparent 0 38px,rgba(70,120,210,.28) 38px 40px)}
+@media(max-width:860px){.ppr{background-image:linear-gradient(90deg,transparent 40px,rgba(226,54,43,.75) 40px 42px,transparent 42px),repeating-linear-gradient(180deg,transparent 0 38px,rgba(70,120,210,.25) 38px 40px)}}
+.sec-h h2,.sec-h h2.big{font-size:clamp(38px,18.4px + 5.4vw,86px)!important;min-width:0}
+.root[lang=es] .sec-h h2,.root[lang=fr] .sec-h h2{font-size:clamp(40px,18px + 6.1vw,96px)!important}
+.sec-h h2 .lt{overflow-wrap:anywhere}
+.sec-h h2:has(sup) img{max-width:calc(100% - 64px)!important}
+@media(min-width:700px){.names{flex-wrap:nowrap}.names img{height:auto!important;max-height:84px;width:40%}}
+
 @keyframes wslide{to{transform:translateX(calc(-1px * var(--dx)))}}
 
 </style>
